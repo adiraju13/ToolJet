@@ -427,6 +427,9 @@ class DataSourceManagerComponent extends React.Component {
       case 'bigquery': {
         return datasourceOptions?.authentication_type?.value === 'service_account' ? true : false;
       }
+      case 'quickbooks': {
+        return false;
+      }
       default:
         return true;
     }
